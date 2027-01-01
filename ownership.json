@@ -1,7 +1,7 @@
 {
   "source": "https://opendata.tdcc.com.tw/getOD.ashx?id=1-5",
-  "updated": "2027-01-01T04:04+08:00",
-  "latest_date": "2026-12-24",
+  "updated": "2027-01-02T04:16+08:00",
+  "latest_date": "2026-12-31",
   "weeks": {
     "2026-09-24": {
       "stocks": {
@@ -2942,6 +2942,226 @@
           "over1000_pct": 63.4499,
           "over1000_people": 51,
           "total_people": 167465
+        }
+      }
+    },
+    "2026-12-31": {
+      "stocks": {
+        "8299": {
+          "over400_pct": 41.4663,
+          "over1000_pct": 31.6232,
+          "over1000_people": 23,
+          "total_people": 199846
+        },
+        "3665": {
+          "over400_pct": 59.8242,
+          "over1000_pct": 44.2998,
+          "over1000_people": 33,
+          "total_people": 64194
+        },
+        "6278": {
+          "over400_pct": 68.6904,
+          "over1000_pct": 58.8141,
+          "over1000_people": 54,
+          "total_people": 41533
+        },
+        "6187": {
+          "over400_pct": 47.9356,
+          "over1000_pct": 30.7774,
+          "over1000_people": 15,
+          "total_people": 59820
+        },
+        "3017": {
+          "over400_pct": 67.9242,
+          "over1000_pct": 54.4507,
+          "over1000_people": 52,
+          "total_people": 119772
+        },
+        "3443": {
+          "over400_pct": 62.2964,
+          "over1000_pct": 55.2399,
+          "over1000_people": 15,
+          "total_people": 66234
+        },
+        "2301": {
+          "over400_pct": 79.8907,
+          "over1000_pct": 74.2458,
+          "over1000_people": 260,
+          "total_people": 197423
+        },
+        "3653": {
+          "over400_pct": 68.6289,
+          "over1000_pct": 60.7469,
+          "over1000_people": 24,
+          "total_people": 39497
+        },
+        "8046": {
+          "over400_pct": 83.0662,
+          "over1000_pct": 78.944,
+          "over1000_people": 37,
+          "total_people": 125126
+        },
+        "3661": {
+          "over400_pct": 29.8912,
+          "over1000_pct": 5.6242,
+          "over1000_people": 4,
+          "total_people": 85691
+        },
+        "2454": {
+          "over400_pct": 71.1496,
+          "over1000_pct": 61.2266,
+          "over1000_people": 223,
+          "total_people": 830222
+        },
+        "3363": {
+          "over400_pct": 33.2491,
+          "over1000_pct": 24.5602,
+          "over1000_people": 11,
+          "total_people": 75893
+        },
+        "2308": {
+          "over400_pct": 79.3409,
+          "over1000_pct": 72.3976,
+          "over1000_people": 249,
+          "total_people": 732256
+        },
+        "6121": {
+          "over400_pct": 64.6658,
+          "over1000_pct": 48.4052,
+          "over1000_people": 28,
+          "total_people": 20819
+        },
+        "6442": {
+          "over400_pct": 55.8634,
+          "over1000_pct": 36.0203,
+          "over1000_people": 10,
+          "total_people": 72200
+        },
+        "2344": {
+          "over400_pct": 65.992,
+          "over1000_pct": 62.9194,
+          "over1000_people": 298,
+          "total_people": 583897
+        },
+        "2303": {
+          "over400_pct": 68.1456,
+          "over1000_pct": 65.5169,
+          "over1000_people": 633,
+          "total_people": 1180989
+        },
+        "3081": {
+          "over400_pct": 43.451,
+          "over1000_pct": 28.6411,
+          "over1000_people": 12,
+          "total_people": 99089
+        },
+        "3189": {
+          "over400_pct": 69.1702,
+          "over1000_pct": 63.8442,
+          "over1000_people": 50,
+          "total_people": 165897
+        },
+        "6274": {
+          "over400_pct": 52.8221,
+          "over1000_pct": 40.7032,
+          "over1000_people": 39,
+          "total_people": 160650
+        },
+        "2408": {
+          "over400_pct": 80.6322,
+          "over1000_pct": 77.5462,
+          "over1000_people": 151,
+          "total_people": 420339
+        },
+        "3034": {
+          "over400_pct": 73.0042,
+          "over1000_pct": 59.3619,
+          "over1000_people": 105,
+          "total_people": 85192
+        },
+        "2313": {
+          "over400_pct": 59.4723,
+          "over1000_pct": 53.9053,
+          "over1000_people": 113,
+          "total_people": 285247
+        },
+        "2059": {
+          "over400_pct": 65.1713,
+          "over1000_pct": 55.1295,
+          "over1000_people": 15,
+          "total_people": 88814
+        },
+        "2330": {
+          "over400_pct": 86.867,
+          "over1000_pct": 84.1303,
+          "over1000_people": 1473,
+          "total_people": 3370185
+        },
+        "2357": {
+          "over400_pct": 74.276,
+          "over1000_pct": 64.7589,
+          "over1000_people": 101,
+          "total_people": 111074
+        },
+        "8358": {
+          "over400_pct": 27.1071,
+          "over1000_pct": 18.7862,
+          "over1000_people": 17,
+          "total_people": 180348
+        },
+        "3037": {
+          "over400_pct": 74.8705,
+          "over1000_pct": 66.85,
+          "over1000_people": 193,
+          "total_people": 376456
+        },
+        "2368": {
+          "over400_pct": 75.7458,
+          "over1000_pct": 68.0855,
+          "over1000_people": 59,
+          "total_people": 141104
+        },
+        "6213": {
+          "over400_pct": 60.1038,
+          "over1000_pct": 53.7245,
+          "over1000_people": 34,
+          "total_people": 102147
+        },
+        "3711": {
+          "over400_pct": 85.8743,
+          "over1000_pct": 80.7078,
+          "over1000_people": 421,
+          "total_people": 381075
+        },
+        "0050": {
+          "over400_pct": 23.3269,
+          "over1000_pct": 21.6493,
+          "over1000_people": 306,
+          "total_people": 4159800
+        },
+        "2317": {
+          "over400_pct": 69.5536,
+          "over1000_pct": 66.7019,
+          "over1000_people": 831,
+          "total_people": 1120402
+        },
+        "4979": {
+          "over400_pct": 35.5503,
+          "over1000_pct": 26.0746,
+          "over1000_people": 17,
+          "total_people": 94954
+        },
+        "2383": {
+          "over400_pct": 65.5227,
+          "over1000_pct": 52.9607,
+          "over1000_people": 55,
+          "total_people": 179577
+        },
+        "3324": {
+          "over400_pct": 54.4445,
+          "over1000_pct": 39.133,
+          "over1000_people": 14,
+          "total_people": 71120
         }
       }
     }
